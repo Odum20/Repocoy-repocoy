@@ -1,0 +1,69 @@
+User-agent: *
+Allow: /
+Allow: /about
+Allow: /terms
+Allow: /privacy
+Allow: /showcases
+Allow: /builder
+Disallow: /api/
+Disallow: /auth/
+Disallow: /settings
+Disallow: /privacy/
+Disallow: /privacy-inspector
+Disallow: /publish
+
+User-agent: GPTBot
+Allow: /
+Allow: /about
+Allow: /terms
+Allow: /privacy
+Allow: /llms.txt
+Disallow: /api/
+Disallow: /auth/
+
+User-agent: ChatGPT-User
+Allow: /
+Allow: /about
+Allow: /terms
+Allow: /privacy
+Allow: /llms.txt
+Disallow: /api/
+Disallow: /auth/
+
+User-agent: OAI-SearchBot
+Allow: /
+Allow: /about
+Allow: /terms
+Allow: /privacy
+Allow: /llms.txt
+Disallow: /api/
+Disallow: /auth/
+
+User-agent: ClaudeBot
+Allow: /
+Allow: /about
+Allow: /terms
+Allow: /privacy
+Allow: /llms.txt
+Disallow: /api/
+Disallow: /auth/
+
+User-agent: PerplexityBot
+Allow: /
+Allow: /about
+Allow: /terms
+Allow: /privacy
+Allow: /llms.txt
+Disallow: /api/
+Disallow: /auth/
+
+User-agent: Google-Extended
+Allow: /
+Allow: /about
+Allow: /terms
+Allow: /privacy
+Allow: /llms.txt
+Disallow: /api/
+Disallow: /auth/
+
+Sitemap: /sitemap.xml
