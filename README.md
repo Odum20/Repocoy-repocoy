@@ -19,8 +19,6 @@ Teams working with TypeScript systems need predictable architecture, verified do
 - **TypeScript**
 
 ## Included Materials
-
-- [llms.txt](./public/llms.txt)
 - [robots.txt](./public/robots.txt)
 
 ## Credits & Acknowledgements
