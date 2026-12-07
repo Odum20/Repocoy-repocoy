@@ -1,5 +1,7 @@
 # Repocoy
 
+[![Verified by Repocoy](./.repocoy/verified-badge.svg)](https://ais-dev-tco4mu4ckogvs2iovjy2f5-743819806865.europe-west2.run.app/verify/Odum20/Repocoy-repocoy)
+
 ## Project Overview
 
 Code stays private, work goes public. Curate docs, screenshots, and visuals from private GitHub repositories, inspect for secrets with a built-in Privacy Inspector, and publish a separate public showcase without exposing source code.

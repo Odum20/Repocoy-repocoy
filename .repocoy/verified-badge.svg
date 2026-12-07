@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="128" viewBox="0 0 560 128" role="img" aria-label="Verified with Repocoy: 41 commits · 79 files private · Stack: TypeScript, JavaScript, React, Express, Tailwind CSS, Motion, Vite, esbuild">
+  <title>Verified with Repocoy — 41 commits · 79 files private · Stack: TypeScript, JavaScript, React, Express, Tailwind CSS, Motion, Vite, esbuild</title>
+  <style>
+    .plate { fill: url(#plateLight); stroke: #cbd5e1; }
+    .plate-rim { stroke: #ffffff; stroke-opacity: 0.9; }
+    .divider { stroke: #e2e8f0; }
+    .kicker { fill: #64748b; }
+    .brand-repo { fill: #0f172a; }
+    .brand-coy { fill: #0891b2; }
+    .stat-num { fill: #020617; }
+    .stat-muted { fill: #64748b; }
+    .stat-dot { fill: #cbd5e1; }
+    .stack-label { fill: #64748b; }
+    .chip { fill: #ffffff; stroke: #e2e8f0; }
+    .chip-text { fill: #0e7490; }
+    .mark-back { fill: url(#markSlateLight); stroke: #94a3b8; stroke-opacity: 0.45; }
+
+    @media (prefers-color-scheme: dark) {
+      .plate { fill: url(#plateDark); stroke: #334155; stroke-opacity: 0.85; }
+      .plate-rim { stroke: #22d3ee; stroke-opacity: 0.35; }
+      .divider { stroke: #1e293b; }
+      .kicker { fill: #94a3b8; }
+      .brand-repo { fill: #ffffff; }
+      .brand-coy { fill: #22d3ee; }
+      .stat-num { fill: #ffffff; }
+      .stat-muted { fill: #94a3b8; }
+      .stat-dot { fill: #475569; }
+      .stack-label { fill: #94a3b8; }
+      .chip { fill: #0f172a; fill-opacity: 0.85; stroke: #334155; }
+      .chip-text { fill: #67e8f9; }
+      .mark-back { fill: url(#markSlateDark); stroke: #22d3ee; stroke-opacity: 0.35; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="plateLight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="plateDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1d2330"/>
+      <stop offset="55%" stop-color="#141923"/>
+      <stop offset="100%" stop-color="#0f131b"/>
+    </linearGradient>
+    <linearGradient id="cyanVisor" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="markSlateLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="markSlateDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Main card container -->
+  <rect class="plate" x="1" y="1" width="558" height="126" rx="12" stroke-width="1.2"/>
+  <line class="plate-rim" x1="18" y1="2" x2="542" y2="2" stroke-width="1"/>
+
+  <!-- Row 1 Left: Repocoy Hexagon Mark + Brand Wordmark -->
+  <g transform="translate(14, 12) scale(0.35)">
+    <path class="mark-back" d="M 44 4 L 78 23.5 L 78 62.5 L 44 82 L 10 62.5 L 10 23.5 Z" stroke-width="1.5"/>
+    <path d="M 44 12 L 72 28 L 72 58 L 44 74 L 16 58 L 16 28 Z" fill="url(#cyanVisor)" opacity="0.96"/>
+    <path d="M 35 32 L 23 43 L 35 54" fill="none" stroke="#ffffff" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 53 32 L 65 43 L 53 54" fill="none" stroke="#ffffff" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="44" cy="43" r="4.8" fill="#ffffff"/>
+  </g>
+
+  <text x="53" y="30.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" letter-spacing="-0.25">
+    <tspan class="kicker" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">VERIFIED WITH </tspan>
+    <tspan class="brand-repo" font-size="14.5" font-weight="800">Repo</tspan><tspan class="brand-coy" font-size="14.5" font-weight="800">coy</tspan>
+  </text>
+
+  <!-- Row 1 Right: Commits & Private Files aligned with Brand Wordmark -->
+  <text x="544" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">
+    <tspan class="stat-num" font-weight="700">41</tspan>
+    <tspan class="stat-muted"> commits </tspan>
+    <tspan class="stat-dot">· </tspan>
+    <tspan class="stat-num" font-weight="700">79</tspan>
+    <tspan class="stat-muted"> files private</tspan>
+  </text>
+
+  <!-- Hairline divider -->
+  <line class="divider" x1="16" y1="51" x2="544" y2="51" stroke-width="1"/>
+
+  <!-- Row 2+: Stack Label & Full Wrapped Stack Chips -->
+  <text class="stack-label" x="16" y="78.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8">STACK</text>
+  <rect class="chip" x="62" y="64" width="86" height="22" rx="5" stroke-width="1"/>
+  <text class="chip-text" x="105.0" y="78.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500">TypeScript</text>
+  <rect class="chip" x="154" y="64" width="86" height="22" rx="5" stroke-width="1"/>
+  <text class="chip-text" x="197.0" y="78.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500">JavaScript</text>
+  <rect class="chip" x="246" y="64" width="52" height="22" rx="5" stroke-width="1"/>
+  <text class="chip-text" x="272.0" y="78.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500">React</text>
+  <rect class="chip" x="304" y="64" width="66" height="22" rx="5" stroke-width="1"/>
+  <text class="chip-text" x="337.0" y="78.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500">Express</text>
+  <rect class="chip" x="376" y="64" width="100" height="22" rx="5" stroke-width="1"/>
+  <text class="chip-text" x="426.0" y="78.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500">Tailwind CSS</text>
+  <rect class="chip" x="482" y="64" width="59" height="22" rx="5" stroke-width="1"/>
+  <text class="chip-text" x="511.5" y="78.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500">Motion</text>
+  <rect class="chip" x="16" y="92" width="46" height="22" rx="5" stroke-width="1"/>
+  <text class="chip-text" x="39.0" y="106.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500">Vite</text>
+  <rect class="chip" x="68" y="92" width="66" height="22" rx="5" stroke-width="1"/>
+  <text class="chip-text" x="101.0" y="106.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500">esbuild</text>
+</svg>
