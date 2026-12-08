@@ -1,6 +1,6 @@
 # Repocoy
 
-[![Verified by Repocoy](./.repocoy/verified-badge.svg)](https://ais-dev-tco4mu4ckogvs2iovjy2f5-743819806865.europe-west2.run.app/verify/Odum20/Repocoy-repocoy)
+[![Published with Repocoy](./.repocoy/verified-badge.svg)](https://repo-coy.vercel.app/verify/Odum20/Repocoy-repocoy)
 
 ## Project Overview
 
@@ -15,10 +15,6 @@ Teams working with TypeScript systems need predictable architecture, verified do
 - Modular architecture built around TypeScript
 - Includes 3 curated architecture & technical documentation files
 - Structured public Repocoy layout generated with source isolation
-
-## Technology Stack
-
-- **TypeScript**
 
 ## Included Materials
 - [robots.txt](./public/robots.txt)
