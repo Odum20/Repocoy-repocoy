@@ -1,8 +1,14 @@
 # Repocoy
 
+[![Published with Repocoy](./.repocoy/verified-badge.svg)](https://ais-dev-tco4mu4ckogvs2iovjy2f5-743819806865.europe-west2.run.app/verify/Odum20/Repocoy-repocoy)
+
 **Code stays Private, Work Goes Public.**
 
 Repocoy helps developers and teams turn private GitHub repositories into standalone public project showcases without exposing source code, secrets, or changing the visibility of the original repository.
+
+## License
+
+Repocoy documentation and visual artifacts are provided under **All Rights Reserved**.
 
 ---
 

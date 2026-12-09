@@ -5,8 +5,9 @@
   "sourceRepoId": "1481973686",
   "sourceRepoFullName": "Odum20/Repocoy",
   "boundaryCounts": {
-    "includedFilesCount": 13,
-    "sourceFilesProtected": 84
+    "sourceFilesProtected": 84,
+    "includedFilesCount": 14,
+    "failedFilesCount": 0
   },
   "excludedSourceFilesCount": 84,
   "publicRepoName": "Repocoy-repocoy",
@@ -18,11 +19,9 @@
   "license": "All-Rights-Reserved",
   "primaryLanguage": "TypeScript",
   "includedFiles": [
-    "Architecture.md",
-    "LICENSE",
     "README.md",
-    "UGC/UGC VIDEO LINK.txt",
-    "UGC/repocyugcad-compressed.mp4",
+    "LICENSE",
+    "Architecture.md",
     "public/assets/aistudio/image_6b910103.png",
     "public/assets/aistudio/image_7df7e701.png",
     "public/assets/aistudio/image_8119f11c.png",
@@ -30,11 +29,13 @@
     "public/pwa-maskable-512x512.png",
     "public/robots.txt",
     "repocoy-og-card-light-1200x630.png",
+    "UGC/repocyugcad-compressed.mp4",
+    "UGC/UGC VIDEO LINK.txt",
+    ".repocoy/showcase-preview.png",
     ".repocoy/manifest.json"
   ],
   "coverImageUrl": "https://raw.githubusercontent.com/Odum20/Repocoy-repocoy/HEAD/.repocoy/showcase-preview.png",
-  "previewImageSource": "app-logo",
-  "previewAssetPath": "public/apple-touch-icon.png",
+  "previewImageSource": "manual",
   "liveDemoUrl": "https://repo-coy.vercel.app",
   "selectedAssetIds": [
     "custom_1796582430381_j47hn",
@@ -44,10 +45,10 @@
     "asset_1481973686_13_image_6b910103_png",
     "asset_1481973686_16_image_7df7e701_png",
     "asset_1481973686_18_image_8119f11c_png",
-    "asset_1481973686_29_image_e5e3da1b_png",
-    "asset_1481973686_39_pwa_maskable_512x512_png",
-    "asset_1481973686_42_robots_txt",
-    "asset_1481973686_43_repocoy_og_card_light_1200x630_png"
+    "asset_1481973686_30_image_e5e3da1b_png",
+    "asset_1481973686_40_pwa_maskable_512x512_png",
+    "asset_1481973686_43_robots_txt",
+    "asset_1481973686_44_repocoy_og_card_light_1200x630_png"
   ],
   "assetOverrides": {},
   "assetReplacements": {},
@@ -73,7 +74,7 @@
       "name": "UGC VIDEO LINK.txt",
       "folder": "UGC",
       "content": "",
-      "remoteUrl": "https://raw.githubusercontent.com/Odum20/Repocoy-repocoy/main/UGC/UGC%20VIDEO%20LINK.txt",
+      "remoteUrl": "https://raw.githubusercontent.com/Odum20/Repocoy-repocoy/HEAD/UGC/UGC%20VIDEO%20LINK.txt",
       "mimeType": "text/plain",
       "isBase64": false,
       "sizeBytes": 0,
@@ -84,6 +85,10 @@
   ],
   "quarantineOverrideUnlocked": false,
   "overriddenAssetIds": [],
+  "acknowledgedWarningPaths": [
+    "README.md",
+    "UGC/repocyugcad-compressed.mp4"
+  ],
   "proofOfWorkDisplay": {
     "showBrand": true,
     "showCommitStats": true,
@@ -92,8 +97,8 @@
   "proofOfWork": {
     "enabled": true,
     "algorithm": "HMAC-SHA256",
-    "fingerprint": "7c555fdfddaf",
-    "signature": "7c555fdfddaffa3a1cedaafbfb1d440cf531637713df1b75a562add2ff22baf9",
+    "fingerprint": "005fa42733f4",
+    "signature": "005fa42733f4212f677b8d6050ac23e8b671747b4614b4118bd18246f6117724",
     "verifyPath": "/verify/Odum20/Repocoy-repocoy",
     "display": {
       "showBrand": true,
@@ -115,13 +120,11 @@
         "Node.js",
         "Vite"
       ],
-      "commitCount": 54,
+      "commitCount": 55,
       "lockedSourceFilesCount": 84,
       "includedFilesCount": 12,
       "includedFilesSha256": "fd5e50fb7fb1f69747a973b3e5b62df1e3ae87ed74b2d94f3cf7ede87d20bade",
-      "issuedAt": "2026-12-09T11:56:36.237Z"
+      "issuedAt": "2026-12-09T12:47:19.343Z"
     }
-  },
-  "schemaVersion": "1.0",
-  "lastSyncedAt": "Just now"
+  }
 }
