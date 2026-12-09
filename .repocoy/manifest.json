@@ -5,11 +5,10 @@
   "sourceRepoId": "1481973686",
   "sourceRepoFullName": "Odum20/Repocoy",
   "boundaryCounts": {
-    "sourceFilesProtected": 83,
-    "includedFilesCount": 14,
-    "failedFilesCount": 0
+    "includedFilesCount": 13,
+    "sourceFilesProtected": 84
   },
-  "excludedSourceFilesCount": 83,
+  "excludedSourceFilesCount": 84,
   "publicRepoName": "Repocoy-repocoy",
   "publicRepoFullName": "Odum20/Repocoy-repocoy",
   "publishedAt": "2026-12-09",
@@ -19,9 +18,11 @@
   "license": "All-Rights-Reserved",
   "primaryLanguage": "TypeScript",
   "includedFiles": [
-    "README.md",
-    "LICENSE",
     "Architecture.md",
+    "LICENSE",
+    "README.md",
+    "UGC/UGC VIDEO LINK.txt",
+    "UGC/repocyugcad-compressed.mp4",
     "public/assets/aistudio/image_6b910103.png",
     "public/assets/aistudio/image_7df7e701.png",
     "public/assets/aistudio/image_8119f11c.png",
@@ -29,9 +30,6 @@
     "public/pwa-maskable-512x512.png",
     "public/robots.txt",
     "repocoy-og-card-light-1200x630.png",
-    "UGC/repocyugcad-compressed.mp4",
-    "UGC/UGC VIDEO LINK.txt",
-    ".repocoy/showcase-preview.png",
     ".repocoy/manifest.json"
   ],
   "coverImageUrl": "https://raw.githubusercontent.com/Odum20/Repocoy-repocoy/HEAD/.repocoy/showcase-preview.png",
@@ -94,8 +92,8 @@
   "proofOfWork": {
     "enabled": true,
     "algorithm": "HMAC-SHA256",
-    "fingerprint": "1f7c07d88d07",
-    "signature": "1f7c07d88d07a3164cc75cc024449f9b08020008e91b69bcab1f635a56f763b7",
+    "fingerprint": "7c555fdfddaf",
+    "signature": "7c555fdfddaffa3a1cedaafbfb1d440cf531637713df1b75a562add2ff22baf9",
     "verifyPath": "/verify/Odum20/Repocoy-repocoy",
     "display": {
       "showBrand": true,
@@ -117,11 +115,13 @@
         "Node.js",
         "Vite"
       ],
-      "commitCount": 53,
-      "lockedSourceFilesCount": 83,
+      "commitCount": 54,
+      "lockedSourceFilesCount": 84,
       "includedFilesCount": 12,
       "includedFilesSha256": "fd5e50fb7fb1f69747a973b3e5b62df1e3ae87ed74b2d94f3cf7ede87d20bade",
-      "issuedAt": "2026-12-09T10:30:27.670Z"
+      "issuedAt": "2026-12-09T11:56:36.237Z"
     }
-  }
+  },
+  "schemaVersion": "1.0",
+  "lastSyncedAt": "Just now"
 }
