@@ -1,32 +1,92 @@
 # Repocoy
 
-[![Published with Repocoy](./.repocoy/verified-badge.svg)](https://repo-coy.vercel.app/verify/Odum20/Repocoy-repocoy)
+[![Published with Repocoy](./.repocoy/verified-badge.svg)](https://ais-dev-gomgzr3thgbtpgirx5va6y-715733979205.europe-west3.run.app/verify/Odum20/Repocoy-repocoy)
 
-## Project Overview
+**Code stays Private, Work Goes Public.**
 
-Code stays private, work goes public. Curate docs, screenshots, and visuals from private GitHub repositories, inspect for secrets with a built-in Privacy Inspector, and publish a separate public showcase without exposing source code.
+Repocoy helps developers and teams turn private GitHub repositories into standalone public project showcases without exposing source code, secrets, or changing the visibility of the original repository.
 
-## Problem Solved
+---
 
-Teams working with TypeScript systems need predictable architecture, verified documentation, and visual clarity without exposing proprietary internal implementation details.
+## Overview
 
-## Key Features
+Private projects often contain valuable documentation, architecture diagrams, benchmarks, and product screenshots worth sharing with recruiters, clients, or the developer community. Repocoy isolates source directories and internal configuration files while letting you curate approved docs and media into a separate public showcase repository.
 
-- Modular architecture built around TypeScript
-- Includes 3 curated architecture & technical documentation files
-- Structured public Repocoy layout generated with source isolation
+---
 
-## Included Materials
-- [robots.txt](./public/robots.txt)
+## Core Features
 
-## Credits & Acknowledgements
+### 1. Showcase Builder (`/builder`)
+- **Three-Panel Curation Workspace:** Inspect the original repository tree, curate approved files (`README.md`, `LICENSE`, `CHANGELOG.md`, `CONTRIBUTING.md`, docs, screenshots, diagrams, and assets), and preview the final public layout side by side.
+- **Asset Organization & Previews:** Preview Markdown and visual assets before selecting, filter by category, rename exported artifacts, and organize them into clean public folders.
+- **Showcase README Generator:** Generate and customize a structured public `README.md` covering project overview, problem solved, key features, tech stack, visual previews, and license terms.
 
-Maintained by Kwesi Atopi Odum (Odum20). Published via Repocoy Builder.
+### 2. Pre-Publication Privacy Inspector (`/privacy`)
+- **Multi-Layer Security Scanning:** Inspects generated `README.md`, `LICENSE`, filenames, paths, and file contents for `.env` files, API keys, tokens, credentials, private keys/certificates, database connection strings, internal endpoints, personal data, and accidentally selected source code.
+- **Strict Publication Gates:** Blocks confirmed secrets or protected source files automatically, requires explicit confirmation for warning items, and supports inline redaction or safe replacement without modifying the original repository.
 
-## Relevant Links
+### 3. Dual-Mode Publishing Engine (`/publish`)
+- **Live GitHub Mode:** When GitHub OAuth (`GITHUB_CLIENT_ID` & `GITHUB_CLIENT_SECRET`) is configured, Repocoy creates a new separate public repository under your account, uploads only the approved files and generated README, and leaves your private repository untouched.
+- **Sandbox Simulation Mode:** When GitHub OAuth credentials are not yet configured, you can explore sample repositories, run real server-side Privacy Inspector checks, duplicate-name guards, and simulate publication workflows end to end.
 
-- Source Owner: https://github.com/Odum20
-- Architecture & Docs: ./docs
+### 4. Account & Workspace Sync (`/overview`, `/repositories`, `/showcases`, `/settings`)
+- Server-side GitHub OAuth session handling (`repo`, `read:user`) keeping tokens out of browser storage.
+- Firebase Authentication (Google Sign-In) with Firestore persistence for workspace export defaults.
+
+---
+
+## Tech Stack
+
+- **Frontend:** React 19, TypeScript, Vite, Tailwind CSS v4, React Router, Lucide Icons
+- **Backend:** Express (`server.ts`), `tsx`, GitHub REST & OAuth APIs
+- **Auth & Persistence:** Server-side session cookies, Firebase Auth & Cloud Firestore
+
+---
+
+## Getting Started
+
+### 1. Install Dependencies
+
+```bash
+npm install
+```
+
+### 2. Configure Environment Variables
+
+Copy `.env.example` and configure the variables you need:
+
+```bash
+# Hosted URL used for GitHub OAuth callbacks
+APP_URL="[REDACTED_PRIVATE_ENDPOINT]"
+
+# GitHub OAuth App credentials (https://github.com/settings/developers)
+GITHUB_CLIENT_ID=""
+GITHUB_CLIENT_SECRET=""
+```
+
+### 3. Run Development Server
+
+```bash
+npm run dev
+```
+
+The Express server and Vite middleware listen on port `3000` by default.
+
+### 4. Type Check & Production Build
+
+```bash
+npm run lint
+npm run build
+```
+
+---
+
+## Security & Source Isolation Guarantees
+
+- Source code directories and protected extensions are excluded from public export selection by default and blocked by the server-side Privacy Inspector.
+- GitHub OAuth tokens are stored strictly in server-side sessions and are never sent to frontend code.
+- Repocoy never modifies the contents or visibility of your original private repositories.
+- Duplicate target repository checks and explicit final user confirmation are required before publication.
 
 ## License
 

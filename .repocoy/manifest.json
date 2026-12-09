@@ -12,7 +12,7 @@
   "excludedSourceFilesCount": 83,
   "publicRepoName": "Repocoy-repocoy",
   "publicRepoFullName": "Odum20/Repocoy-repocoy",
-  "publishedAt": "2026-12-08",
+  "publishedAt": "2026-12-09",
   "headline": "Repocoy",
   "description": "Code stays private, work goes public. Curate docs, screenshots, and visuals from private GitHub repositories, inspect for secrets with a built-in Privacy Inspector, and publish a separate public showcase without exposing source code.",
   "summary": "Code stays private, work goes public. Curate docs, screenshots, and visuals from private GitHub repositories, inspect for secrets with a built-in Privacy Inspector, and publish a separate public showcase without exposing source code.",
@@ -35,20 +35,21 @@
     ".repocoy/manifest.json"
   ],
   "coverImageUrl": "https://raw.githubusercontent.com/Odum20/Repocoy-repocoy/HEAD/.repocoy/showcase-preview.png",
-  "previewImageSource": "manual",
+  "previewImageSource": "app-logo",
+  "previewAssetPath": "public/apple-touch-icon.png",
   "liveDemoUrl": "https://repo-coy.vercel.app",
   "selectedAssetIds": [
     "custom_1796582430381_j47hn",
     "asset_1481973686_0_README_md",
     "asset_1481973686_1_Architecture_md",
     "custom_gh_UGC_UGC_VIDEO_LINK_txt",
-    "asset_1481973686_11_image_6b910103_png",
-    "asset_1481973686_13_image_7df7e701_png",
-    "asset_1481973686_15_image_8119f11c_png",
-    "asset_1481973686_24_image_e5e3da1b_png",
-    "asset_1481973686_34_pwa_maskable_512x512_png",
-    "asset_1481973686_37_robots_txt",
-    "asset_1481973686_38_repocoy_og_card_light_1200x630_png"
+    "asset_1481973686_13_image_6b910103_png",
+    "asset_1481973686_16_image_7df7e701_png",
+    "asset_1481973686_18_image_8119f11c_png",
+    "asset_1481973686_29_image_e5e3da1b_png",
+    "asset_1481973686_39_pwa_maskable_512x512_png",
+    "asset_1481973686_42_robots_txt",
+    "asset_1481973686_43_repocoy_og_card_light_1200x630_png"
   ],
   "assetOverrides": {},
   "assetReplacements": {},
@@ -93,8 +94,8 @@
   "proofOfWork": {
     "enabled": true,
     "algorithm": "HMAC-SHA256",
-    "fingerprint": "626d0195ee79",
-    "signature": "626d0195ee79f9b374dd8c6b086c68fb4d176711954f3ff4350a9b0745c6621c",
+    "fingerprint": "1f7c07d88d07",
+    "signature": "1f7c07d88d07a3164cc75cc024449f9b08020008e91b69bcab1f635a56f763b7",
     "verifyPath": "/verify/Odum20/Repocoy-repocoy",
     "display": {
       "showBrand": true,
@@ -116,11 +117,11 @@
         "Node.js",
         "Vite"
       ],
-      "commitCount": 48,
+      "commitCount": 53,
       "lockedSourceFilesCount": 83,
       "includedFilesCount": 12,
       "includedFilesSha256": "fd5e50fb7fb1f69747a973b3e5b62df1e3ae87ed74b2d94f3cf7ede87d20bade",
-      "issuedAt": "2026-12-08T15:34:49.303Z"
+      "issuedAt": "2026-12-09T10:30:27.670Z"
     }
   }
 }
