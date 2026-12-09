@@ -1,7 +1,5 @@
 # Repocoy
 
-[![Published with Repocoy](./.repocoy/verified-badge.svg)](https://ais-dev-gomgzr3thgbtpgirx5va6y-715733979205.europe-west3.run.app/verify/Odum20/Repocoy-repocoy)
-
 **Code stays Private, Work Goes Public.**
 
 Repocoy helps developers and teams turn private GitHub repositories into standalone public project showcases without exposing source code, secrets, or changing the visibility of the original repository.
@@ -30,8 +28,8 @@ Private projects often contain valuable documentation, architecture diagrams, be
 - **Sandbox Simulation Mode:** When GitHub OAuth credentials are not yet configured, you can explore sample repositories, run real server-side Privacy Inspector checks, duplicate-name guards, and simulate publication workflows end to end.
 
 ### 4. Account & Workspace Sync (`/overview`, `/repositories`, `/showcases`, `/settings`)
-- Server-side GitHub OAuth session handling (`repo`, `read:user`) keeping tokens out of browser storage.
-- Firebase Authentication (Google Sign-In) with Firestore persistence for workspace export defaults.
+- Server-side GitHub OAuth session handling (`repo`, `read:user`) with encrypted HTTP-only cookies keeping tokens out of browser storage.
+- Local browser persistence (`localStorage` & `IndexedDB`) for workspace export defaults and in-progress showcase drafts, synced with GitHub repository manifests.
 
 ---
 
@@ -39,7 +37,7 @@ Private projects often contain valuable documentation, architecture diagrams, be
 
 - **Frontend:** React 19, TypeScript, Vite, Tailwind CSS v4, React Router, Lucide Icons
 - **Backend:** Express (`server.ts`), `tsx`, GitHub REST & OAuth APIs
-- **Auth & Persistence:** Server-side session cookies, Firebase Auth & Cloud Firestore
+- **Auth & Persistence:** Server-side GitHub OAuth with encrypted HTTP-only session cookies, `localStorage` & `IndexedDB` draft storage
 
 ---
 
@@ -57,7 +55,7 @@ Copy `.env.example` and configure the variables you need:
 
 ```bash
 # Hosted URL used for GitHub OAuth callbacks
-APP_URL="[REDACTED_PRIVATE_ENDPOINT]"
+APP_URL="http://localhost:3000"
 
 # GitHub OAuth App credentials (https://github.com/settings/developers)
 GITHUB_CLIENT_ID=""
@@ -87,9 +85,6 @@ npm run build
 - GitHub OAuth tokens are stored strictly in server-side sessions and are never sent to frontend code.
 - Repocoy never modifies the contents or visibility of your original private repositories.
 - Duplicate target repository checks and explicit final user confirmation are required before publication.
-
-## License
-
 Repocoy documentation and visual artifacts are provided under **All Rights Reserved**.
 
 ---
