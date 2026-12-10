@@ -1,9 +1,6 @@
 {
   "version": "1.0",
   "generator": "repocoy",
-  "originRepoName": "Repocoy",
-  "sourceRepoId": "1481973686",
-  "sourceRepoFullName": "Odum20/Repocoy",
   "boundaryCounts": {
     "includedFilesCount": 13,
     "sourceFilesProtected": 85
@@ -95,17 +92,17 @@
   "proofOfWork": {
     "enabled": true,
     "algorithm": "HMAC-SHA256",
-    "fingerprint": "21466f6f8d9b",
-    "signature": "21466f6f8d9b755d913be5c0dc12a1a38a0ea9e5643d10b5e1a8d8f413a2e2be",
-    "verifyPath": "/verify/Odum20/Repocoy-repocoy",
+    "fingerprint": "0f241f65b1c0",
+    "signature": "0f241f65b1c0ef7b5f9353236816b599852e4398a870681020004deb346c8829",
+    "verifyPath": "https://repocoy.com",
     "display": {
       "showBrand": true,
       "showCommitStats": true,
       "showStack": true
     },
     "stats": {
-      "version": "1.0",
-      "sourceRepoFullName": "Odum20/Repocoy",
+      "version": "1.1",
+      "sourceRepoHash": "07c5a4015fc403d23a8e2254d9c22fc4828c10acdfcaa1bfab49f4613387d242",
       "publicRepoFullName": "Odum20/Repocoy-repocoy",
       "primaryLanguage": "React",
       "languages": [
@@ -118,13 +115,14 @@
         "Node.js",
         "Vite"
       ],
-      "commitCount": 58,
+      "commitCount": 59,
       "lockedSourceFilesCount": 85,
       "includedFilesCount": 12,
       "includedFilesSha256": "fd5e50fb7fb1f69747a973b3e5b62df1e3ae87ed74b2d94f3cf7ede87d20bade",
-      "issuedAt": "2026-12-10T08:49:40.496Z"
+      "issuedAt": "2026-12-10T13:05:42.495Z"
     }
   },
-  "schemaVersion": "1.0",
-  "lastSyncedAt": "Just now"
+  "schemaVersion": "1.1",
+  "lastSyncedAt": "Just now",
+  "sourceRepoHash": "07c5a4015fc403d23a8e2254d9c22fc4828c10acdfcaa1bfab49f4613387d242"
 }
