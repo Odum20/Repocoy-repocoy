@@ -92,9 +92,8 @@
   "proofOfWork": {
     "enabled": true,
     "algorithm": "HMAC-SHA256",
-    "fingerprint": "0f241f65b1c0",
-    "signature": "0f241f65b1c0ef7b5f9353236816b599852e4398a870681020004deb346c8829",
-    "verifyPath": "https://repocoy.com",
+    "fingerprint": "c6d9d5582d9c",
+    "signature": "c6d9d5582d9c375cc3d4510ae6e69eecc3d74c117cc9a777f52cc164c610256e",
     "display": {
       "showBrand": true,
       "showCommitStats": true,
@@ -115,11 +114,11 @@
         "Node.js",
         "Vite"
       ],
-      "commitCount": 59,
+      "commitCount": 63,
       "lockedSourceFilesCount": 85,
       "includedFilesCount": 12,
       "includedFilesSha256": "fd5e50fb7fb1f69747a973b3e5b62df1e3ae87ed74b2d94f3cf7ede87d20bade",
-      "issuedAt": "2026-12-10T13:05:42.495Z"
+      "issuedAt": "2026-12-18T00:07:17.042Z"
     }
   },
   "schemaVersion": "1.1",

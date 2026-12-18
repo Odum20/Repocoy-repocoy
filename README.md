@@ -1,6 +1,6 @@
 # Repocoy
 
-[![Published with Repocoy](./.repocoy/verified-badge.svg)](https://ais-dev-tco4mu4ckogvs2iovjy2f5-743819806865.europe-west2.run.app/verify/Odum20/Repocoy-repocoy)
+[![Published with Repocoy](./.repocoy/verified-badge.svg)](https://repocoy.com)
 
 **Code stays Private, Work Goes Public.**
 

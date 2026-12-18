@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="85" viewBox="0 0 840 85" role="img" aria-label="Published with Repocoy: 59 commits · 85 files private · Stack: React, TypeScript, Express, Tailwind CSS, Bun, Motion, Node.js, Vite">
-  <title>Published with Repocoy — 59 commits · 85 files private · Stack: React, TypeScript, Express, Tailwind CSS, Bun, Motion, Node.js, Vite</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="85" viewBox="0 0 840 85" role="img" aria-label="Published with Repocoy: 63 commits · 85 files private · Stack: React, TypeScript, Express, Tailwind CSS, Bun, Motion, Node.js, Vite">
+  <title>Published with Repocoy — 63 commits · 85 files private · Stack: React, TypeScript, Express, Tailwind CSS, Bun, Motion, Node.js, Vite</title>
   <style>
     .plate { fill: #ffffff; stroke: #e4e4e7; }
     .divider { stroke: #e4e4e7; }
@@ -11,8 +11,9 @@
     .stat-dot { fill: #a1a1aa; }
     .stack-label { fill: #71717a; }
     .stack-item { fill: #18181b; }
-    .mark-back { fill: #18181b; stroke: #d4d4d8; }
-    .mark-visor { fill: #0891b2; }
+    .mark-circle { fill: #0b1124; stroke: #d4d4d8; }
+    .mark-band { fill: #0b1124; }
+    .mark-eyes { stroke: #06b6d4; }
 
     @media (prefers-color-scheme: dark) {
       .plate { fill: #0c0c0f; stroke: #27272a; }
@@ -25,21 +26,41 @@
       .stat-dot { fill: #52525b; }
       .stack-label { fill: #a1a1aa; }
       .stack-item { fill: #e4e4e7; }
-      .mark-back { fill: #18181b; stroke: #27272a; }
-      .mark-visor { fill: #06b6d4; }
+      .mark-circle { fill: #0b1124; stroke: #27272a; }
+      .mark-band { fill: #0b1124; }
+      .mark-eyes { stroke: #22d3ee; }
     }
   </style>
 
   <!-- Flat Architectural Plate -->
   <rect class="plate" x="0.75" y="0.75" width="838.5" height="83.5" rx="8" stroke-width="1"/>
 
-  <!-- Row 1 Left: Repocoy Hexagon Mark + Brand Wordmark -->
-  <g transform="translate(16, 10.5) scale(0.32)">
-    <path class="mark-back" d="M 44 4 L 78 23.5 L 78 62.5 L 44 82 L 10 62.5 L 10 23.5 Z" stroke-width="1.5"/>
-    <path class="mark-visor" d="M 44 12 L 72 28 L 72 58 L 44 74 L 16 58 L 16 28 Z"/>
-    <path d="M 35 32 L 23 43 L 35 54" fill="none" stroke="#ffffff" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M 53 32 L 65 43 L 53 54" fill="none" stroke="#ffffff" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="44" cy="43" r="4.8" fill="#ffffff"/>
+  <!-- Row 1 Left: Repocoy Emblem + Brand Wordmark -->
+  <g transform="translate(16, 10.5) scale(0.27)">
+    <defs>
+      <clipPath id="repocoy-badge-emblem-clip">
+        <circle cx="50" cy="50" r="47.5"/>
+      </clipPath>
+    </defs>
+    <circle class="mark-circle" cx="50" cy="50" r="48" stroke-width="2"/>
+    <g clip-path="url(#repocoy-badge-emblem-clip)">
+      <!-- Hat Crown & Brim -->
+      <path fill="#ffffff" d="M 33 34 L 38 19 C 41 17 45 20 50 20 C 55 20 59 17 62 19 L 67 34 Z"/>
+      <path class="mark-band" d="M 33.5 30.5 Q 50 27.5 66.5 30.5 L 67.5 34.5 Q 50 31.5 32.5 34.5 Z"/>
+      <path fill="#ffffff" d="M 12 45 C 24 34 76 34 88 45 C 74 39 26 39 12 45 Z"/>
+      <!-- Wispy Hair Tufts -->
+      <path fill="#ffffff" d="M 36 41 L 24 50 L 30 49 L 25 58 L 33 50 Z"/>
+      <path fill="#ffffff" d="M 64 41 L 76 50 L 70 49 L 75 58 L 67 50 Z"/>
+      <!-- Face Jawline Frame -->
+      <path fill="#ffffff" d="M 31 44 C 31 64 69 64 69 44 L 73 44 C 73 68 27 68 27 44 Z"/>
+      <!-- Cyan Coding Eyes (< >) -->
+      <path class="mark-eyes" d="M 45 47.5 L 38.5 53 L 45 58.5" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="mark-eyes" d="M 55 47.5 L 61.5 53 L 55 58.5" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Collar, Shoulders, Arms & Shirt -->
+      <path fill="#ffffff" d="M 17 70 H 39 L 50 80 L 61 70 H 83 V 77 H 65 V 100 H 35 V 77 H 17 Z"/>
+      <path fill="#ffffff" d="M 41 69 L 47 76 L 40 76 Z M 59 69 L 53 76 L 60 76 Z"/>
+      <path fill="#ffffff" d="M 17 70 L 12 67 M 17 73 L 10 73 M 17 76 L 12 79 M 83 70 L 88 67 M 83 73 L 90 73 M 83 76 L 88 79" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
   </g>
 
   <text x="52" y="28.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" letter-spacing="-0.2">
@@ -48,7 +69,7 @@
   </text>
   <!-- Row 1 Right: Commits & Private Files pinned cleanly to right GitHub edge -->
   <text x="822" y="28.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">
-    <tspan class="stat-num" font-weight="700">59</tspan>
+    <tspan class="stat-num" font-weight="700">63</tspan>
     <tspan class="stat-muted"> commits </tspan>
     <tspan class="stat-dot">· </tspan>
     <tspan class="stat-num" font-weight="700">85</tspan>
