@@ -3,9 +3,9 @@
   "generator": "repocoy",
   "boundaryCounts": {
     "includedFilesCount": 13,
-    "sourceFilesProtected": 86
+    "sourceFilesProtected": 87
   },
-  "excludedSourceFilesCount": 86,
+  "excludedSourceFilesCount": 87,
   "publicRepoName": "Repocoy-repocoy",
   "publicRepoFullName": "Odum20/Repocoy-repocoy",
   "publishedAt": "2026-12-09",
@@ -86,18 +86,24 @@
   ],
   "proofOfWorkDisplay": {
     "showBrand": true,
-    "showCommitStats": true,
-    "showStack": true
+    "showStack": true,
+    "showOriginDate": true,
+    "showCommits": true,
+    "showPrivateFiles": true,
+    "showCommitStats": true
   },
   "proofOfWork": {
     "enabled": true,
     "algorithm": "HMAC-SHA256",
-    "fingerprint": "7d60c420fddd",
-    "signature": "7d60c420fddda6f231b1753e415f1bb34540378cda17a26e0230edaf81bdc49b",
+    "fingerprint": "ac462036c1d9",
+    "signature": "ac462036c1d9cd82a3d7d3a474cb368032cea0280926a489680541417f6fc6ee",
     "display": {
       "showBrand": true,
-      "showCommitStats": true,
-      "showStack": true
+      "showStack": true,
+      "showOriginDate": true,
+      "showCommits": true,
+      "showPrivateFiles": true,
+      "showCommitStats": true
     },
     "stats": {
       "version": "1.1",
@@ -114,12 +120,12 @@
         "Node.js",
         "Vite"
       ],
-      "commitCount": 68,
-      "lockedSourceFilesCount": 86,
+      "commitCount": 70,
+      "lockedSourceFilesCount": 87,
       "includedFilesCount": 12,
       "includedFilesSha256": "fd5e50fb7fb1f69747a973b3e5b62df1e3ae87ed74b2d94f3cf7ede87d20bade",
       "originCreatedAt": "2026-12-03T10:20:54Z",
-      "issuedAt": "2026-12-24T23:14:56.445Z"
+      "issuedAt": "2026-12-30T15:24:25.618Z"
     }
   },
   "schemaVersion": "1.1",
